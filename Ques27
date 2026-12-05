@@ -1,21 +1,35 @@
-import java.util.*;
-class Main {
+
+import java.util.Scanner;
+
+class ElectricityBill {
     public static void main(String[] args) {
-        System.out.println("Enter the current unit:");
-        Scanner sc=new Scanner(System.in);
-        int a=sc.nextInt();
-        if (a<=100){
-            System.out.println("Free");
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter electricity units: ");
+        int units = sc.nextInt();
+
+        double bill = 0;
+        double surcharge = 0;
+
+        if (units <= 100) {
+            bill = 0;
         }
-        else if (a>=101 && a<=300){
-            System.out.println("Electricity bill is:" + (5*a));
+        else if (units <= 300) {
+            bill = (units - 100) * 5;
         }
-        
-        else if (a>=301 && a<=500){
-            System.out.println("Electricity bill is:" + (10*a));
+        else {
+            bill = (200 * 5) + (units - 300) * 10;
         }
-        else{
-            System.out.println("Unit is above 500 so apply surcharge");
+
+        if (units > 500) {
+            surcharge = bill * 0.10;
+            bill = bill + surcharge;
         }
+
+        System.out.println("Electricity Bill: Rs." + bill);
+        System.out.println("Surcharge: Rs." + surcharge);
+        System.out.println("Total Bill: Rs." + bill);
+
+        sc.close();
     }
 }
