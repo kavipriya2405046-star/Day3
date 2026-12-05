@@ -1,0 +1,17 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int l1=a%10;
+        int l2=b%10;
+        if (l1==l2){
+            System.out.println("Last digit are equal");
+        }
+        else{
+            System.out.println("Last digit are not equal");
+        }
+    }
+}
