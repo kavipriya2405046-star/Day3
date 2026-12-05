@@ -1,0 +1,17 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int pro=a*b;
+        if (pro>0){
+            System.out.println("Positive");
+        }
+        
+        else{
+            System.out.println("Negative");
+        }
+    }
+}
