@@ -1,0 +1,19 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if (a%3==0 && a%5==0){
+            if (a%8!=0){
+            System.out.println("Divisible by 3 and 5");
+        }
+            else{
+                System.out.println("Divisible by 3,5 and 8");
+            }
+        }
+        else{
+            System.out.println("Not divisible");
+        }
+    }
+}
