@@ -1,0 +1,15 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int f=a/100;
+        if (f%2==0){
+            System.out.println("Even");
+        }
+        else{
+            System.out.println("Odd");
+        }
+    }
+}
