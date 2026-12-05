@@ -1,0 +1,21 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if (a<=18){
+            System.out.println("Low battery");
+        }
+        else if (a<=70){
+            System.out.println("50% consumed");
+        }
+        
+        else if (a<=100){
+            System.out.println("battery full");
+        }
+        else{
+            System.out.println("Invalid");
+        }
+    }
+}
