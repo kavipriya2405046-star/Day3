@@ -1,0 +1,14 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the numbers:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if ((a&1)==0){
+            System.out.println("Even");
+        }
+        else{
+            System.out.println("Odd");
+        }
+    }
+}
