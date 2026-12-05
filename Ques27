@@ -1,0 +1,21 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter the current unit:");
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if (a<=100){
+            System.out.println("Free");
+        }
+        else if (a>=101 && a<=300){
+            System.out.println("Electricity bill is:" + (5*a));
+        }
+        
+        else if (a>=301 && a<=500){
+            System.out.println("Electricity bill is:" + (10*a));
+        }
+        else{
+            System.out.println("Unit is above 500 so apply surcharge");
+        }
+    }
+}
